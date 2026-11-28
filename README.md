@@ -14,7 +14,7 @@ A shared task board where a group splits up to-do lists, tracks progress, and de
 - Set up **Checkstyle** for the team, wrote JUnit 5 tests, and reviewed teammates' pull requests
 
 **[MovieMatch](https://github.com/mavisa1618-droid/MovieMatch)** · Python, graphs, Tkinter, Plotly
-A movie recommender that treats 2,269 films as a weighted graph and explains every suggestion. **Bridge mode** uses breadth-first search to find the film halfway between your favourite and a friend's. Tested with pytest, with CI on GitHub Actions.
+A movie recommender that treats 2,269 films as a weighted graph and explains every suggestion. **Bridge mode** uses breadth-first search to find the film halfway between your favourite and a friend's. Tested with pytest, with CI on GitHub Actions. I also designed the 90s video-store interface
 
 **[Why Do African Power Grids Fail?](https://github.com/mavisa1618-droid/african-grid-reliability)** · R, ggplot2, statistics
 An exploratory analysis of electricity reliability across 54 African countries, using Clean Air Task Force data. I led the question on how income, grid losses and network size relate to outages (log-log regression and a bootstrap confidence interval). Cleaning functions are tested with testthat.
